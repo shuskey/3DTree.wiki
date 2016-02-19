@@ -9,9 +9,10 @@ Try an early prototype here: <http://www.shuskey.com/3dtree/>.  This is a Flash 
 
 [Link to Initial Demo Explanation](Initial-Demo-Explained)
 
-**This project defines the 3D Family Tree File Utility**
-See my project named "3DTree" for the Unity Code that creates the Platformer Gaming experience for your Family Tree:
-[GitHub 3DTree](https://github.com/shuskey/3DTree)
+**This project defines the Unity Scripts and Resources that create the Platformer Gaming experience for your Family Tree:
+
+See the 3D Family Tree File Utility for the project that creates the Family History data needed by this project at
+[GitHub 3DTree](https://github.com/shuskey/3DTreeFileUtility)
 
 There is a new twist to 3D family history that has not been tapped yet.  Today 3D Family history seems to be about layering 2D charts into 3D space, or mapping out the entire family tree in 3D space as a chart.
 
