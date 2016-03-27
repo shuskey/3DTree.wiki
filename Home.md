@@ -1,13 +1,9 @@
 Welcome to the 3DTree wiki!
 # Walk, Jump, and PLAY Through Your Family History!
 
-[Link to Screen Shot of Demo](https://drive.google.com/open?id=0B70f_SAoxh1uZHNqUDlBTXlFWE0)
+[Link to Screen Shot of 3DFT](https://drive.google.com/file/d/0B70f_SAoxh1uNGtvb3g4d2VjcWc/view?usp=sharing)
 
 3D Family Tree - Currently Under Development – Scott Huskey
-
-Try an early prototype here: <http://www.shuskey.com/3dtree/>.  This is a Flash App, so you may need to choose a browser that supports Flash.
-
-[Link to Initial Demo Explanation](Initial-Demo-Explained)
 
 **This project defines the Unity Scripts and Resources that create the Platformer Gaming experience for your Family Tree:
 
